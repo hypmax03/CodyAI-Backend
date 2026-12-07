@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Environment variables (never commit real secrets)
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Coverage & testing artifacts
+coverage/
+.nyc_output/
+
+# Secrets, keys & database dumps
+*.pem
+*.key
+*.p12
+*.pfx
+*.dump
+*.sqlite
+*.db
+
+# Runtime & temporary files
+tmp/
+*.tmp
+*.pid
+*.seed
+*.pid.lock
+.DS_Store
+Thumbs.db
